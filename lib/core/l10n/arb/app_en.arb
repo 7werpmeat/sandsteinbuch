@@ -1,0 +1,576 @@
+{
+  "@@locale": "en",
+  "appTitle": "Sandsteinbuch",
+  "loginTitle": "Login",
+  "startTitle": "Home",
+  "routeSearchTitle": "Route search",
+  "routeDetailTitle": "Route details",
+  "tourCreateTitle": "Add tour",
+  "tourBookTitle": "Tour logbook",
+  "tourBookEmpty": "No tours recorded yet.",
+  "tourBookNoFilterResults": "No tours match these filters.",
+  "tourBookClearFiltersAction": "Clear filters",
+  "tourBookLoadError": "Tours could not be loaded.",
+  "tourBookNoPartners": "No partners",
+  "tourBookCount": "{count, plural, =1{1 tour} other{{count} tours}}",
+  "@tourBookCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tourBookCountInYear": "{count, plural, =1{1 tour} other{{count} tours}} in {year}",
+  "@tourBookCountInYear": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "tourYearFilterLabel": "Year",
+  "tourAllYears": "All years",
+  "tourStyleFilterLabel": "Style",
+  "tourAllStyles": "All styles",
+  "tourEditTitle": "Edit tour",
+  "tourEditAction": "Edit",
+  "tourUpdateAction": "Save changes",
+  "tourUpdateError": "The tour could not be updated.",
+  "tourDeleteTitle": "Delete tour?",
+  "tourDeleteConfirmation": "Do you really want to delete this tour?",
+  "tourDeleteAction": "Delete",
+  "tourDeleteError": "The tour could not be deleted.",
+  "tourNotFound": "This tour could not be found.",
+  "statisticsTitle": "Statistics",
+  "profileTitle": "Profile",
+  "feedbackTitle": "Feedback",
+  "navStart": "Home",
+  "navSearch": "Search",
+  "navTours": "Tours",
+  "navStatistics": "Statistics",
+  "navProfile": "Profile",
+  "placeholderMessage": "Placeholder – the feature will be added later.",
+  "tourCreateAction": "Add a tour",
+  "tourSelectRoute": "Select route",
+  "tourRouteLabel": "Route",
+  "tourDateLabel": "Date",
+  "tourSelectDate": "Select date",
+  "tourStyleLabel": "Style",
+  "tourStyleVorstieg": "Lead",
+  "tourStyleNachstieg": "Second",
+  "tourStyleRotpunkt": "Redpoint",
+  "tourStyleAlleingang": "Solo",
+  "tourPartnersLabel": "Partners",
+  "tourAddPartnerAction": "Add partner",
+  "tourPartnerNameLabel": "Name",
+  "tourPartnerAddError": "The partner could not be saved.",
+  "tourPartnersLoadError": "Partners could not be loaded.",
+  "tourCancelAction": "Cancel",
+  "tourNotesLabel": "Notes (optional)",
+  "tourSaveAction": "Save tour",
+  "tourRouteRequired": "Please select a route.",
+  "tourDateRequired": "Please select a date.",
+  "tourDateFutureError": "The date cannot be in the future.",
+  "tourSaveError": "The tour could not be saved. Please try again.",
+  "tourRoutesLoadError": "Routes could not be loaded.",
+  "tourNoRoutesAvailable": "No routes are available.",
+  "retryAction": "Try again",
+  "feedbackAction": "Feedback",
+  "loginAction": "Login",
+  "returnToAppAction": "Return to the app",
+  "appearanceTitle": "Appearance",
+  "themeModeLabel": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "appLogoTitle": "App logo",
+  "logoPaletteWald": "Forest",
+  "logoPaletteElbe": "Elbe Mist",
+  "logoPaletteSand": "Sandstone",
+  "logoPaletteAbend": "Alpenglow",
+  "logoPaletteMoos": "Moss",
+  "logoPaletteNacht": "Summit Night",
+  "logoPaletteBeere": "Blueberry",
+  "logoPaletteGranit": "Granite",
+  "statsOverview": "Overview",
+  "statsGrades": "Grades",
+  "statsAreas": "Areas",
+  "statsPartners": "Partners",
+  "startSeason": "Season {year}",
+  "@startSeason": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "startStatTours": "Tours",
+  "startStatSummits": "Summits",
+  "startLatestTour": "Latest tour",
+  "startNewSummits": "New summits {year}",
+  "@startNewSummits": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "startNoNewSummits": "No new summits this year yet.",
+  "startEmpty": "No tours yet. Log your first tour.",
+  "startLoadError": "The overview could not be loaded.",
+  "routeSearchHint": "Search summit or route",
+  "routeAreaFilterLabel": "Area",
+  "routeAllAreas": "All areas",
+  "routeSortName": "Name",
+  "routeSortGrade": "Grade",
+  "routeSearchNoResults": "No routes found.",
+  "routeSampleBadge": "Sample",
+  "routeGradeLabel": "Grade",
+  "routeDescriptionLabel": "Description",
+  "routeTopoPlaceholder": "Topo coming later.",
+  "routeAscents": "{count, plural, =0{No ascents of your own yet} =1{1 ascent of your own} other{{count} ascents of your own}}",
+  "@routeAscents": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "routeOwnToursTitle": "My ascents",
+  "routeNotFound": "This route was not found.",
+  "routeGradeAll": "All grades",
+  "routeGradeRange": "Grade {from}–{to}",
+  "@routeGradeRange": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "routeSortChip": "Sort: {sort}",
+  "@routeSortChip": {
+    "placeholders": {
+      "sort": {
+        "type": "String"
+      }
+    }
+  },
+  "routeNotClimbedFilter": "Not climbed",
+  "routeWatchlistFilter": "Watchlist",
+  "routeClimbedCount": "Climbed {count}×",
+  "@routeClimbedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "routeWatchlistAdd": "Add to watchlist",
+  "routeWatchlistRemove": "Remove from watchlist",
+  "routeSampleFooter": "Sample data · offline · real route data will follow (SBB)",
+  "routeGradeSheetTitle": "Grade range",
+  "doneAction": "Done",
+  "routeLogTourAction": "Log a tour on this route",
+  "routeClimbedTile": "climbed",
+  "statsAllYears": "All time",
+  "statsYearLabel": "Period",
+  "statsAllTime": "All years",
+  "statsEmpty": "No tours in the selected period.",
+  "statsHardestLead": "hardest lead",
+  "statsLeadShare": "lead",
+  "statsMostFrequentGrade": "most frequent grade",
+  "statsToursPerMonth": "Tours per month",
+  "statsGradePyramid": "Grade pyramid (lead)",
+  "statsGradeDistribution": "All tours by grade",
+  "statsHardestLeadPerYear": "Hardest lead per year",
+  "statsInvalidGrades": "{count} tours without a valid grade",
+  "@statsInvalidGrades": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "statsTopPartner": "Most frequent partner",
+  "statsToursCount": "{count, plural, =1{1 tour} other{{count} tours}}",
+  "@statsToursCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "statsSummitsCount": "{count, plural, =1{1 summit} other{{count} summits}}",
+  "@statsSummitsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "statsPartnerRanking": "Partner ranking",
+  "statsWeekdays": "Weekdays",
+  "statsStyles": "Styles",
+  "statsNoPartners": "No tours with partners yet.",
+  "statsNone": "–",
+  "startWelcome": "Welcome back",
+  "startHello": "Hello, {name}",
+  "@startHello": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "startHelloAnonymous": "Hello!",
+  "startGoalTitle": "Yearly goal",
+  "startGoalProgress": "{done} of {goal} summits",
+  "@startGoalProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "startGoalReached": "Goal reached!",
+  "startGoalNotSet": "Set a yearly goal: how many summits do you want to climb this year?",
+  "startGoalSetAction": "Set goal",
+  "startRepeatAction": "Again",
+  "startRepeatDone": "Tour logged with today's date.",
+  "profileLocalHint": "Local profile, no account",
+  "profileNameLabel": "Name",
+  "profileNamePlaceholder": "Your name",
+  "profileEditName": "Change name",
+  "profilePartnersTitle": "Climbing partners",
+  "profileNoPartners": "No partners yet.",
+  "profileRenameAction": "Rename",
+  "profileRenameTitle": "Rename partner",
+  "profileDeletePartnerTitle": "Delete partner?",
+  "profileDeletePartnerLinked": "{name} is linked to {count, plural, =1{1 tour} other{{count} tours}}. The tours stay, only {name} is removed from them.",
+  "@profileDeletePartnerLinked": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profileDeletePartnerUnlinked": "{name} will be deleted.",
+  "@profileDeletePartnerUnlinked": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "Settings",
+  "languageLabel": "Language",
+  "languageSystem": "System",
+  "languageGerman": "Deutsch",
+  "languageEnglish": "English",
+  "goalLabel": "Yearly goal",
+  "goalValue": "{count} summits",
+  "@goalValue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "goalNone": "No goal",
+  "goalDialogLabel": "Summits per year",
+  "goalInvalid": "Please enter a number from 1 to 999.",
+  "saveAction": "Save",
+  "removeAction": "Remove",
+  "backupAction": "Backup & export (JSON/CSV)",
+  "aboutTitle": "Data source and licenses",
+  "aboutVersion": "Version {version}",
+  "@aboutVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutDataSource": "All routes in this version are invented sample data. Real route data will follow once the Saxon climbing club (SBB) agrees.",
+  "aboutOffline": "All data stays on this device. The app sends nothing.",
+  "aboutLicenses": "Open source licenses",
+  "aboutSourceCode": "Source code on GitHub",
+  "feedbackIntro": "Help make the app better.",
+  "feedbackCategoryLabel": "What is it about?",
+  "feedbackIdea": "Idea",
+  "feedbackBug": "Bug",
+  "feedbackPraise": "Praise",
+  "feedbackOther": "Other",
+  "feedbackMessageLabel": "Your message",
+  "feedbackMessageHint": "What do you like, what is missing, what annoys you?",
+  "feedbackMessageRequired": "Please write a message.",
+  "feedbackRatingLabel": "How do you like the app?",
+  "feedbackRatingStar": "{count} of 5 stars",
+  "@feedbackRatingStar": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "feedbackDeviceInfo": "Attach device info",
+  "feedbackDeviceInfoHint": "App version and operating system · off by default",
+  "feedbackSendMail": "Open email draft",
+  "feedbackCopy": "Copy text",
+  "feedbackCopied": "Feedback text copied. You can paste it into an email now.",
+  "feedbackMailFallback": "No email app found. The text was copied.",
+  "feedbackSubject": "Sandsteinbuch feedback: {category}",
+  "@feedbackSubject": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "feedbackBodyRating": "Rating: {count}/5",
+  "@feedbackBodyRating": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "feedbackBodyDevice": "Device: {info}",
+  "@feedbackBodyDevice": {
+    "placeholders": {
+      "info": {
+        "type": "String"
+      }
+    }
+  },
+  "backupTitle": "Backup & export",
+  "backupIntro": "Your data belongs to you. Save it as a file or move it to another device.",
+  "backupExportJson": "Full backup (JSON)",
+  "backupExportJsonHint": "All tours, routes, partners and the watchlist",
+  "backupExportCsv": "Tours as a table (CSV)",
+  "backupExportCsvHint": "Opens in Excel or Numbers",
+  "backupSave": "Save",
+  "backupShare": "Share",
+  "backupImport": "Import backup",
+  "backupImportHint": "Existing data stays; duplicate tours are skipped.",
+  "backupPreviewTitle": "Check import",
+  "backupPreviewBody": "{routes} new routes, {partners} new partners, {tours} new tours. {duplicates} tours already exist.",
+  "@backupPreviewBody": {
+    "placeholders": {
+      "routes": {
+        "type": "int"
+      },
+      "partners": {
+        "type": "int"
+      },
+      "tours": {
+        "type": "int"
+      },
+      "duplicates": {
+        "type": "int"
+      }
+    }
+  },
+  "backupImportAction": "Import",
+  "backupNothingNew": "This file contains nothing new.",
+  "backupImported": "{count, plural, =1{1 tour imported.} other{{count} tours imported.}}",
+  "@backupImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupSaved": "File saved.",
+  "backupError": "The file was not imported: {reason}",
+  "@backupError": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "backupErrorNotJson": "not a valid JSON file.",
+  "backupErrorWrongFormat": "not a Sandsteinbuch backup.",
+  "backupErrorVersion": "this backup version is not supported.",
+  "backupErrorField": "invalid or missing values.",
+  "backupErrorReference": "references inside the file do not match.",
+  "backupFailed": "Action failed. Nothing was changed.",
+  "privacyTitle": "Privacy",
+  "privacyLocalTitle": "Everything stays on your device",
+  "privacyLocal": "Sandsteinbuch stores tours, partners, watchlist, photos and settings only on this device.",
+  "privacyNoAccountTitle": "No account, no tracking",
+  "privacyNoAccount": "There is no sign-in, no advertising and no analytics or crash reporting.",
+  "privacyNetworkTitle": "No internet connection",
+  "privacyNetwork": "The app never connects to the internet by itself. Only when you send feedback or share a file does it hand data to the app you choose.",
+  "privacyDeleteTitle": "Delete and back up",
+  "privacyDelete": "Deleting the app deletes all data. Back it up first under Backup & export.",
+  "legalNoticeTitle": "Legal notice",
+  "legalNoticeProviderTitle": "Information according to § 5 DDG",
+  "legalNoticeContactTitle": "Contact",
+  "legalNoticeEmailLabel": "Email",
+  "legalNoticeResponsibleTitle": "Responsible for content according to § 18 (2) MStV",
+  "tourPhotoLabel": "Photo",
+  "tourPhotoCamera": "Take photo",
+  "tourPhotoGallery": "Choose from gallery",
+  "tourPhotoRemove": "Remove photo",
+  "tourPhotoTooLarge": "The photo is too large (15 MB max).",
+  "tourPhotoError": "The photo could not be loaded.",
+  "aboutSourcesTitle": "Data sources",
+  "aboutNoSources": "No real route data imported yet. All routes are invented samples.",
+  "aboutSource": "{name} · version {version} · license: {license}",
+  "@aboutSource": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "version": {
+        "type": "String"
+      },
+      "license": {
+        "type": "String"
+      }
+    }
+  },
+  "debugImportRoutes": "Import routes (development only)",
+  "routeImportDone": "{inserted} new, {updated} changed, {deleted} deleted, {unchanged} unchanged.",
+  "@routeImportDone": {
+    "placeholders": {
+      "inserted": {
+        "type": "int"
+      },
+      "updated": {
+        "type": "int"
+      },
+      "deleted": {
+        "type": "int"
+      },
+      "unchanged": {
+        "type": "int"
+      }
+    }
+  },
+  "routeImportFailed": "Import aborted, nothing changed. {count} errors, first at line {line}: {message}",
+  "@routeImportFailed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "line": {
+        "type": "int"
+      },
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "startStatLead": "Lead",
+  "startActionWatchlist": "Watchlist ({count})",
+  "@startActionWatchlist": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "startRingSemantics": "Yearly goal: {done} of {goal} summits",
+  "@startRingSemantics": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "startRingSummits": "summits",
+  "startLatestTours": "Latest tours",
+  "startCalendarTitle": "Climbing days",
+  "startCalendarSemantics": "Last {weeks} weeks: {days} climbing days, {tours} tours",
+  "@startCalendarSemantics": {
+    "placeholders": {
+      "weeks": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      },
+      "tours": {
+        "type": "int"
+      }
+    }
+  },
+  "startAnniversaryTitle": "{years, plural, =1{One year ago today} other{{years} years ago today}}",
+  "@startAnniversaryTitle": {
+    "placeholders": {
+      "years": {
+        "type": "int"
+      }
+    }
+  },
+  "startHardestLeadTitle": "Hardest lead {year}",
+  "@startHardestLeadTitle": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "startAreasTitle": "Areas {year}",
+  "@startAreasTitle": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "startAreaLine": "{tours, plural, =1{1 tour} other{{tours} tours}} · {summits, plural, =1{1 summit} other{{summits} summits}}",
+  "@startAreaLine": {
+    "placeholders": {
+      "tours": {
+        "type": "int"
+      },
+      "summits": {
+        "type": "int"
+      }
+    }
+  },
+  "startMilestoneTitle": "Milestone",
+  "startMilestoneReached": "{count} summits reached",
+  "@startMilestoneReached": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "startMilestoneNext": "{left} to go until {next} summits",
+  "@startMilestoneNext": {
+    "placeholders": {
+      "left": {
+        "type": "int"
+      },
+      "next": {
+        "type": "int"
+      }
+    }
+  },
+  "startChecklistTitle": "Let's get started",
+  "startChecklistName": "Set your name",
+  "startChecklistGoal": "Set a yearly goal",
+  "startChecklistTour": "Log your first tour",
+  "startChecklistDone": "done"
+}

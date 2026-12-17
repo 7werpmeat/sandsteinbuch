@@ -1,0 +1,16 @@
+{
+  "format": "gipfelbuch-routes",
+  "version": 1,
+  "source": {
+    "name": "Testquelle",
+    "dataVersion": "2026-01",
+    "license": "Testlizenz (erfunden)"
+  },
+  "routes": [
+    {"externalId": "TST-0001", "name": "Testkante", "summit": "Testturm", "area": "Testgebiet", "grade": "III", "pitches": 2, "description": "Erfundener Testweg, mit Komma.", "deleted": false},
+    {"externalId": "TST-0002", "name": "Testriss", "summit": "Testturm", "area": "Testgebiet", "grade": "IV", "pitches": 1, "description": "Erfundener Testweg.", "deleted": false},
+    {"externalId": "TST-0003", "name": "Testplatte", "summit": "Testnadel", "area": "Testgebiet", "grade": "VI", "pitches": 1, "description": "Erfundener Testweg.", "deleted": false},
+    {"externalId": "TST-0004", "name": "Beispiel Grat Ost", "summit": "Testspitze", "area": "Testgebiet", "grade": "VIIa", "pitches": 3, "description": "Erfundener Beispielweg.", "deleted": false},
+    {"externalId": "TST-0005", "name": "Testdach", "summit": "Testspitze", "area": "Testgebiet", "grade": "VIIb", "pitches": 2, "description": "Mit \"Anführungszeichen\" erfunden.", "deleted": false}
+  ]
+}

@@ -1,0 +1,9 @@
+#source=Testquelle
+#dataVersion=2026-01
+#license=Testlizenz (erfunden)
+externalId,name,summit,area,grade,pitches,description,deleted
+TST-0001,Testkante,Testturm,Testgebiet,III,2,"Erfundener Testweg, mit Komma.",false
+TST-0002,Testriss,Testturm,Testgebiet,IV,1,Erfundener Testweg.,false
+TST-0003,Testplatte,Testnadel,Testgebiet,VI,1,Erfundener Testweg.,false
+TST-0004,Beispiel Grat Ost,Testspitze,Testgebiet,VIIa,3,Erfundener Beispielweg.,false
+TST-0005,Testdach,Testspitze,Testgebiet,VIIb,2,"Mit ""Anführungszeichen"" erfunden.",false

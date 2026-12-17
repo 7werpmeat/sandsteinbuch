@@ -1,0 +1,9 @@
+#source=Testquelle
+#dataVersion=2026-01
+#license=Testlizenz (erfunden)
+externalId,name,summit,area,grade,pitches,description,deleted
+TST-0001,Testkante,Testturm,Testgebiet,III,2,Erfundener Testweg.,false
+TST-0002,Testriss,Testturm,Testgebiet,IV,0,Deleted ungültig,vielleicht
+TST-0003,Testplatte,Testnadel,Testgebiet,VIId,1,Grad ungültig,false
+TST-0004,,Testspitze,Testgebiet,VIIa,3,Name fehlt,false
+TST-0001,Testdach,Testspitze,Testgebiet,VIIb,2,Doppelte externalId,false

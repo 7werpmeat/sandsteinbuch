@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_wald_bg">#F3EFE8</color>
+    <color name="ic_launcher_elbe_bg">#ECE7DC</color>
+    <color name="ic_launcher_sand_bg">#F5EEE4</color>
+    <color name="ic_launcher_abend_bg">#FBEEDF</color>
+    <color name="ic_launcher_moos_bg">#F1F5F2</color>
+    <color name="ic_launcher_nacht_bg">#EEF0F6</color>
+    <color name="ic_launcher_beere_bg">#F3F0F7</color>
+    <color name="ic_launcher_granit_bg">#F2F2F0</color>
+</resources>
